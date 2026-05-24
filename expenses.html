@@ -1,0 +1,82 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+<body>
+
+    <nav class="navbar">
+        <h2 class="logo">StudentBudget</h2>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="budget.html">Budget Planner</a></li>
+            <li><a href="expenses.html">Expenses</a></li>
+            <li><a href="reports.html">Reports</a></li>
+            <li><a href="tips.html">Tips</a></li>
+            <li><a href="login.html">Login</a></li>
+        </ul>
+    </nav>
+
+    <section class="expense-section">
+        <h1>Expense Tracker</h1>
+        <p>Record your daily spending and stay in control of your student budget.</p>
+        <div class="expense-form">
+
+
+
+
+
+
+
+            <input type="text" id="expenseName" placeholder="Expense name">
+
+            <input type="number" id="expenseAmount" placeholder="Amount">
+
+            <select id="expenseCategory">
+                <option>Food</option>
+                <option>Transport</option>
+                <option>Accommodation</option>
+                <option>School Supplies</option>
+                <option>Cellular Service</option>
+            </select>
+
+            <input type="date" id="expenseDate">
+
+            <button class="btn" onclick="addExpense()">
+                Add Expense
+            </button>
+
+        </div>
+
+
+
+
+
+
+
+        <table class="expense-table" id="expenseTable">
+
+            <tr>
+                <th>Expense</th>
+                <th>Category</th>
+                <th>Date</th>
+                <th>Amount</th>
+            </tr>
+
+        </table>
+    </section>
+
+
+
+
+    <script src="script.js"></script>
+
+
+</body>
+</html>

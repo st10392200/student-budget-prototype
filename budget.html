@@ -1,0 +1,104 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Budget Planner</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+    <nav class="navbar">
+
+        <h2 class="logo">StudentBudget</h2>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="budget.html">Budget Planner</a></li>
+            <li><a href="expenses.html">Expenses</a></li>
+            <li><a href="reports.html">Reports</a></li>
+            <li><a href="tips.html">Tips</a></li>
+            <li><a href="login.html">Login</a></li>
+        </ul>
+
+    </nav>
+
+    <section class="budget-section">
+
+        <h1>Monthly Budget Planner</h1>
+
+        <div class="budget-container">
+
+            <div class="budget-card">
+                <h3>Monthly Income</h3>
+                <input type="number" id="income" placeholder="Enter Income">
+            </div>
+
+            <div class="budget-card">
+                <h3>Accommodation</h3>
+                <input type="number" id="accommodation" placeholder="Enter Amount">
+            </div>
+
+            <div class="budget-card">
+                <h3>Transport</h3>
+                <input type="number" id="transport" placeholder="Enter Amount">
+            </div>
+
+            <div class="budget-card">
+                <h3>Food</h3>
+                <input type="number" id="food" placeholder="Enter Amount">
+            </div>
+
+            <div class="budget-card">
+                <h3>School Supplies</h3>
+                <input type="number" id="supplies" placeholder="Enter Amount">
+            </div>
+
+            <div class="budget-card">
+                <h3>Cellular Service</h3>
+                <input type="number" id="cellular" placeholder="Enter Amount">
+            </div>
+
+            <div class="budget-summary">
+                <h3>Budget Overview</h3>
+                <p>Track how your money is planned for the month.</p>
+
+                <div class="progress-box">
+                    <span>Food</span>
+                    <div class="progress"><div class="progress-fill food-progress"></div></div>
+                </div>
+
+                <div class="progress-box">
+                    <span>Transport</span>
+                    <div class="progress"><div class="progress-fill transport-progress"></div></div>
+                </div>
+
+                <div class="progress-box">
+                    <span>Accommodation</span>
+                    <div class="progress"><div class="progress-fill accommodation-progress"></div></div>
+                </div>
+            </div>
+
+        </div>
+        <div class="budget-result">
+            <h3>Budget Result</h3>
+            <p>Total Expenses: <span id="totalExpenses">R0</span></p>
+            <p>Remaining Balance: <span id="remainingBalance">R0</span></p>
+        </div>
+
+        <button class="btn" onclick="calculateBudget()">Save Budget</button>
+
+    </section>
+
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
